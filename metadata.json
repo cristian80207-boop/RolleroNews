@@ -1,0 +1,6 @@
+{
+  "name": "Rollero Magazine",
+  "description": "Rollero Magazine — A quarterly journal of capital stewardship, architecture, infrastructure, and cultural patronage, published as a subsidiary of Rollero Assets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
